@@ -97,14 +97,25 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Semantic Scholar Agentic Access](https://apis.io/agentic-access/semantic-scholar/semantic-scholar-agentic-access/)
 
-#### JSON Schema (4)
+#### JSON Schema (15)
 
 The data models the API reads and writes.
 
 - [AuthorWithPapers](https://apis.io/schemas/semantic-scholar/semantic-scholar-author/)
+- [AuthorBatch](https://apis.io/schemas/semantic-scholar/semantic-scholar-author-batch/)
+- [AuthorIdList](https://apis.io/schemas/semantic-scholar/semantic-scholar-author-id-list/)
+- [AuthorPaperBatch](https://apis.io/schemas/semantic-scholar/semantic-scholar-author-paper-batch/)
+- [AuthorSearchBatch](https://apis.io/schemas/semantic-scholar/semantic-scholar-author-search-batch/)
+- [AuthorWithPapers](https://apis.io/schemas/semantic-scholar/semantic-scholar-author-with-papers/)
 - [Citation](https://apis.io/schemas/semantic-scholar/semantic-scholar-citation/)
+- [CitationBatch](https://apis.io/schemas/semantic-scholar/semantic-scholar-citation-batch/)
 - [Release Metadata](https://apis.io/schemas/semantic-scholar/semantic-scholar-dataset-release/)
+- [FullPaper](https://apis.io/schemas/semantic-scholar/semantic-scholar-full-paper/)
 - [FullPaper](https://apis.io/schemas/semantic-scholar/semantic-scholar-paper/)
+- [PaperBulkSearchBatch](https://apis.io/schemas/semantic-scholar/semantic-scholar-paper-bulk-search-batch/)
+- [PaperRelevanceSearchBatch](https://apis.io/schemas/semantic-scholar/semantic-scholar-paper-relevance-search-batch/)
+- [ReferenceBatch](https://apis.io/schemas/semantic-scholar/semantic-scholar-reference-batch/)
+- [SnippetMatch](https://apis.io/schemas/semantic-scholar/semantic-scholar-snippet-match/)
 
 #### JSON-LD (1)
 
@@ -137,11 +148,23 @@ Postman and Open Collection request collections.
 - [Academic Graph Author Data Release Data API](https://apis.io/collections/semantic-scholar/open-semantic-scholar-release-data-api/)
 - [Academic Graph Author Data Snippet Text API](https://apis.io/collections/semantic-scholar/open-semantic-scholar-snippet-text-api/)
 
-#### Governance rules (1)
+#### Overlays (6)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Semantic Scholar Author Data Api Phrasing Overlay](https://apis.io/overlays/semantic-scholar/semantic-scholar-author-data-api-phrasing-overlay/)
+- [Semantic Scholar Incremental Updates Api Phrasing Overlay](https://apis.io/overlays/semantic-scholar/semantic-scholar-incremental-updates-api-phrasing-overlay/)
+- [Semantic Scholar Paper Data Api Phrasing Overlay](https://apis.io/overlays/semantic-scholar/semantic-scholar-paper-data-api-phrasing-overlay/)
+- [Semantic Scholar Paper Recommendations Api Phrasing Overlay](https://apis.io/overlays/semantic-scholar/semantic-scholar-paper-recommendations-api-phrasing-overlay/)
+- [Semantic Scholar Release Data Api Phrasing Overlay](https://apis.io/overlays/semantic-scholar/semantic-scholar-release-data-api-phrasing-overlay/)
+- [Semantic Scholar Snippet Text Api Phrasing Overlay](https://apis.io/overlays/semantic-scholar/semantic-scholar-snippet-text-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Semantic Scholar — jsonschema rules](https://apis.io/rules/semantic-scholar/semantic-scholar-jsonschema-spectral-rules/)
+- [Semantic Scholar API Rules](https://apis.io/rules/semantic-scholar/semantic-scholar-rules/)
 
 #### Security (2)
 
@@ -175,26 +198,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.semanticscholar.org)
 - [Documentation](https://www.semanticscholar.org/product/api)
 - [Pricing](https://www.semanticscholar.org/product/api)
+- [Changelog](https://www.semanticscholar.org/product/release-notes)
 - [Blog](https://medium.com/ai2-blog/semantic-scholar/home)
 - [Terms of service](https://www.semanticscholar.org/product/api/license)
-- [Privacy policy](https://www.semanticscholar.org/privacy-policy)
 - [GitHub](https://github.com/allenai)
 - [Status](https://status.api.semanticscholar.org/)
 
 ## API Evangelist rating
 
-**Kin Score 33.0** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 35.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.3 |
-| Contract quality | 48.5 |
+| Contract quality | 54.7 |
 | Contract governance | 9.8 |
-| Operational transparency | 36.8 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 28.9 |
+| Access clarity | 31.9 |
 
-**Agent readiness 34.3** — agent-ready
+**Agent readiness 35.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -205,7 +228,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -219,6 +242,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | quarter (partial credit) |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 19.1** — Education & Research
 
